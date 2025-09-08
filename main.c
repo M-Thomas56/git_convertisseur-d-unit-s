@@ -3,6 +3,7 @@
 
 int main()
 {
+    //je ne sais pas si tu me vois mais je suis la//
 int Typeconversion =0;
 float DonneeEntree =0;
 float DonneeSortie =0;
@@ -14,7 +15,7 @@ scanf("%f",&DonneeEntree);
 
 if (Typeconversion==1)
 {
-    DonneeSortie=DonneeEntree*1.8 + 32;
+    DonneeSortie=DonneeEntree*1.8 + 33;
     printf("le resultat est %f",DonneeSortie);
 }
 else if(Typeconversion==2)
