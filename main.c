@@ -15,7 +15,7 @@ scanf("%f",&DonneeEntree);
 
 if (Typeconversion==1)
 {
-    DonneeSortie=DonneeEntree*1.8 + 33;
+    DonneeSortie=DonneeEntree*1.8 + 32;
     printf("le resultat est %f",DonneeSortie);
 }
 else if(Typeconversion==2)
