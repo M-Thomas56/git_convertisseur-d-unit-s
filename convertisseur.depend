@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1746785179 source:c:\users\marct\documents\apprendre le c\0 convertisseur d'unité\convertisseur\main.c
+	<stdio.h>
+	<stdlib.h>
+
